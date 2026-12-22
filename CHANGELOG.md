@@ -4,6 +4,8 @@ Changelog
 **Unreleased**
 --------------
 
+- Build against Kotlin `2.5.20-Beta1`.
+
 - **Fix**: Fix various compatibility issues with Kotlin 2.2+.
 - **Fix**: Fix `ProducerScope` package in RxObservableEmitDetector.
 - Build against lint `32.2.1`.
